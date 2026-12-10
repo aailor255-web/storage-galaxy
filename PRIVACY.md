@@ -6,6 +6,7 @@ Storage Galaxy is a free Windows app that shows what takes up space on your PC a
 
 - The folders and files the app measures, their names and sizes, stay on your PC.
 - The app's settings, the things in its black hole, your planet looks and your Planetizers are saved in the app's own folder on your PC.
+- Pictures you put on planets, and the video frames the Planet chopper shows on its planet, are read and drawn on your PC only.
 - "About you" (things you ask the AI helper to remember, like your email) is saved on your PC, encrypted by Windows. You can see and remove each one in Settings. Removing the app leaves it in the app's folder, so it comes back if you install again; delete about-me.bin there to remove it for good.
 
 ## Google Drive (only if you turn it on)
@@ -39,6 +40,7 @@ Storage Galaxy is a free Windows app that shows what takes up space on your PC a
 - When you ask it to restyle planets, their names, what kind of files are in them, their sizes and how they look now are sent.
 - Cutting or shrinking a video (the Planet chopper) happens on your PC with Windows' own video tools. The original goes into the black hole, so you can take it back.
 - If you ask the helper to set up a Planetizer, it sees the name and contents of that folder, like any other folder it looks at.
+- If you ask it to put a picture on a planet, it sees the picture's name and folder. It looks at the picture itself only when "Look inside files" is on.
 
 ## Talk (only if you use it)
 
